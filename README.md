@@ -21,7 +21,8 @@ Official ARGVUS Dark theme, `solitude`, with its Sticky and Spaced variants.
 | Default highlight | `#798186` |
 | GTK color scheme | `prefer-dark` |
 | Package | `argvus-theme-solitude` |
-| Wallpaper | `/usr/share/backgrounds/argvus/abstract/dark/solitude-abstract-dark.jxl` |
+| Default wallpaper | `/usr/share/backgrounds/argvus/abstract/dark/solitude-abstract-dark.jxl` |
+| Additional wallpaper | `/usr/share/backgrounds/argvus/landscape/dark/solitude-landscape-dark.jxl` |
 
 The values above are the ones declared in
 `src/usr/share/argvus/themes/solitude/theme.toml`, the manifest that the
